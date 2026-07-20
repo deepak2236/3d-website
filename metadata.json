@@ -1,0 +1,6 @@
+{
+  "name": "D4Frame Portfolio Setup",
+  "description": "Portfolio configuration, Routing, Cloudinary, and Firebase Setup for D4Frame",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
